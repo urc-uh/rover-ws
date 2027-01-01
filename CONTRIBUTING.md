@@ -6,20 +6,20 @@ If you haven't got your workspace up and running yet, start with the [Getting St
 
 ## Table of Contents
 <!--ts-->
-   * [How To](#how-to)
-      * [File a bug report](#file-a-bug-report)
-      * [Request a feature](#request-a-feature)
-      * [Work on an ticket/issue](#work-on-an-ticketissue)
-      * [Submit a pull request](#submit-a-pull-request)
-         * [Interactive rebase](#interactive-rebase)
-         * [Ensure commits pass](#ensure-commits-pass)
-         * [Push to remote](#push-to-remote)
-         * [Submit the pull request](#submit-the-pull-request)
-   * [Style](#style)
-      * [Branch naming](#branch-naming)
-      * [Commits](#commits)
-      * [Pull requests](#pull-requests)
-   * [AI Agents](#ai-agents)
+* [How To](#how-to)
+   * [File a bug report](#file-a-bug-report)
+   * [Request a feature](#request-a-feature)
+   * [Work on an ticket/issue](#work-on-an-ticketissue)
+   * [Submit a pull request](#submit-a-pull-request)
+      * [Interactive rebase](#interactive-rebase)
+      * [Ensure commits pass](#ensure-commits-pass)
+      * [Push to remote](#push-to-remote)
+      * [Submit the pull request](#submit-the-pull-request)
+* [Style](#style)
+   * [Branch naming](#branch-naming)
+   * [Commits](#commits)
+   * [Pull requests](#pull-requests)
+* [AI Agents](#ai-agents)
 <!--te-->
 
 ## How To
