@@ -1,0 +1,15 @@
+%YAML 1.2
+---
+launch:
+- arg:
+    name: "control_schema"
+    default: "double"
+- node:
+    pkg: "joy"
+    exec: "joy_node"
+- node:
+    pkg: "basic_drive"
+    exec: "teleop"
+    param:
+    - name: "schema"
+      value: "$(var control_schema)"
